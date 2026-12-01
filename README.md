@@ -1,6 +1,6 @@
 # Final Project 06: Classifying Ionosphere Radar Returns with AdaBoost
 
-**Student:** YOUR NAME
+**Student:** Carla Medacier
 **Course:** CAP 4620 Artificial Intelligence, FAMU
 **Platform:** National Research Platform (NRP)
 
